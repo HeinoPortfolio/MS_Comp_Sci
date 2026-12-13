@@ -62,10 +62,9 @@ The name in the **()** is the name that will appear on the certificate of comple
 > [Advanced Operating Systems and Networking](https://www.coursera.org/account/accomplishments/verify/7Z1XJE3ADI40?utm_source=link&utm_medium=certificate&utm_content=cert_image&utm_campaign=sharing_cta&utm_product=course)   (CS 619 Advanced Operating Systems and Networking) <br>
 > [Software Engineering](https://coursera.org/share/7636178071700aafaa7c374b6f56af7c) (CS 690 Software Engineering) <br>
 > [Artificial Intellingence](https://coursera.org/share/628bc1cabb2634cfa6a2286828318555) (Artificial Intelligence) <br>
-> [Cybersecurity and Secure Software Design]() (Cybersecurity and Secure Software Design)
+> [Cybersecurity and Secure Software Design](https://coursera.org/share/684c6108d966fbec76238f89608a4a9b) (Cybersecurity and Secure Software Design) <br>
+> [Applications of Computability](https://coursera.org/share/0ec4916380c801398f988f20f82ae73a) (CS 681 Applications of Computability)
 
-- **In progress**:
-  - [Applications of Computability]() (Applications of Computability)
 
 ------------------------------------------------------------------------------
 
